@@ -17,7 +17,7 @@ React and TypeScript front ends, Java and Python services, applied AI (LLM, RAG,
 <table>
 <tr><td><b>Now</b></td><td>Full Stack Engineer at GFT Technologies, on a performance-reporting project for Cambridge Associates</td></tr>
 <tr><td><b>Studying</b></td><td>Postgraduate course in Intelligent Systems and Agents, Federal University of Goiás (2026 to 2027)</td></tr>
-<tr><td><b>Certified</b></td><td><a href="https://www.credly.com/badges/ae0fd826-5b58-4f16-b529-0d85ae96a7fd/linked_in_profile">Claude Certified Developer, Foundations</a> (Anthropic, Dec 2026), <a href="https://www.credly.com/badges/cfc4ca3c-88b6-40e3-b25f-7f4f3ff7592b/linked_in_profile">Claude Certified Associate, Foundations</a> (Anthropic, Nov 2026), and Wynxx Developer (GFT, Nov 2026)</td></tr>
+<tr><td><b>Certified</b></td><td><a href="https://www.credly.com/badges/ae0fd826-5b58-4f16-b529-0d85ae96a7fd/linked_in_profile">Claude Certified Developer, Foundations</a> (Anthropic, Dec 2026), FICO Certified Associate, Platform Foundations (FICO, Dec 2026), <a href="https://www.credly.com/badges/cfc4ca3c-88b6-40e3-b25f-7f4f3ff7592b/linked_in_profile">Claude Certified Associate, Foundations</a> (Anthropic, Nov 2026), and Wynxx Developer (GFT, Nov 2026)</td></tr>
 <tr><td><b>Writing</b></td><td><a href="https://www.gft.com/br/pt/blog/estrutura-prompts-ia-generativa-times-tecnologia">Estrutura de Prompts para IA Generativa</a>, a guide for technology teams on the GFT blog (Portuguese, Jul 2026)</td></tr>
 <tr><td><b>Languages</b></td><td>Portuguese (native), English (full professional), Spanish (professional working)</td></tr>
 <tr><td><b>Based in</b></td><td>Brazil, working remotely</td></tr>
@@ -145,6 +145,7 @@ _Feb 2019 to Feb 2020. On-site._
 | Credential | Issuer | Date |
 | --- | --- | --- |
 | [Claude Certified Developer, Foundations](https://www.credly.com/badges/ae0fd826-5b58-4f16-b529-0d85ae96a7fd/linked_in_profile) | Anthropic | Dec 2026 |
+| FICO Certified Associate, Platform Foundations | FICO | Dec 2026 |
 | [Claude Certified Associate, Foundations](https://www.credly.com/badges/cfc4ca3c-88b6-40e3-b25f-7f4f3ff7592b/linked_in_profile) | Anthropic | Nov 2026 |
 | Wynxx Developer | GFT Technologies | Nov 2026 |
 | [Claude Academy: Building with the Claude API](https://academy.claude.com/verify/363935134fc26d38ca5dd6d50156b58a) | Anthropic | Oct 2026 |
