@@ -185,7 +185,7 @@ _Feb 2019 to Feb 2020. On-site._
 
 <div align="center">
 
-_"Empowering minds, guarding freedom, and mentoring humility for a more conscious generation."_
+_"Empowering minds, guarding freedom, and mentoring enthusiasm for a more awake consciousness."_
 
 ![Profile Views](https://komarev.com/ghpvc/?username=francojeferson&label=Profile%20views&color=2f4a73&style=flat-square)
 
